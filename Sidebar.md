@@ -1,0 +1,17 @@
+* [Home Home]
+  
+ * [Tabs Tabs]
+  * [HowToOverview Overview]
+  * [HowToBuilds Builds]
+  * [HowToMarches Marches]
+  * [HowToTrain Train]
+  * [HowtoInfo Info]
+  * [HowtoPlayers Players]
+  * [HowToKnights Knights]
+  * [HowToWilds Wilds]
+  * [HowToOptions Options]
+  * [HowToMessages MessagesOrReports]
+  * [HowToAlliance Alliance]
+
+ * [FAQ Frequently Asked Questions]
+ * [Updates Updates]
